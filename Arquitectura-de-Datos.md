@@ -3,6 +3,8 @@ Esta sección describe la estructura de la base de datos y la lógica de persist
 
 # Modelo Entidad-Relación (Prototipo)
 
+![Modelo E-R del Sistema](https://github.com/TU_USUARIO/REPO/blob/main/main/Db.png?raw=true)
+
 # Estructura DBML (Definición)
 
 Utilizamos el estándar DBML (Database Markup Language) para definir las relaciones. Este código puede ser importado en herramientas como dbdiagram.io para generar esquemas visuales actualizados.
