@@ -2,7 +2,7 @@
 Bienvenidos a la documentación técnica del proyecto. Este espacio centraliza toda la información necesaria para el diseño, desarrollo y mantenimiento del software.
 
 ## Contenido de la Wiki
-* Arquitectura de Datos: Diagramas de base de datos (DBML) y diccionario de datos.
+* [Arquitectura de datos](Arquitectura de datos): Diagramas de base de datos (DBML) y diccionario de datos.
 
 * Requerimientos: Casos de uso y flujos de usuario por departamento.
 
