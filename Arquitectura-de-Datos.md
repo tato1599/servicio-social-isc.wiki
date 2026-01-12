@@ -3,7 +3,7 @@ Esta sección describe la estructura de la base de datos y la lógica de persist
 
 # Modelo Entidad-Relación (Prototipo)
 
-![Modelo E-R del Sistema](https://github.com/TU_USUARIO/REPO/blob/main/main/Db.png?raw=true)
+![Modelo E-R del Sistema](https://github.com/tato1599/servicio-social-isc/blob/main/assets/Db.png)
 
 # Estructura DBML (Definición)
 
