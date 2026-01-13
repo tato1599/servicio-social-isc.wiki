@@ -11,7 +11,7 @@ Automatizar la asignación de espacios físicos (salones y laboratorios) basánd
 
 El siguiente diagrama detalla las facultades de cada rol dentro de la plataforma y cómo interactúan con las funciones del motor de horarios.
 
-![Casos de Uso del Sistema](URL_DE_TU_IMAGEN_AQUI)
+![casos de uso](https://github.com/tato1599/servicio-social-isc/blob/main/assets/casosdeuso.png)
 > *Figura 1: Diagrama de Casos de Uso definiendo los límites de acceso por rol.*
 
 ---
