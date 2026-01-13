@@ -4,7 +4,7 @@ Bienvenidos a la documentación técnica del proyecto. Este espacio centraliza t
 ## Contenido de la Wiki
 * [Arquitectura de datos](https://github.com/tato1599/servicio-social-isc/wiki/Arquitectura-de-Datos): Diagramas de base de datos (DBML) y diccionario de datos.
 
-* Requerimientos: Casos de uso y flujos de usuario por departamento.
+* [Requerimientos](https://github.com/tato1599/servicio-social-isc/wiki/Requerimientos): Casos de uso y flujos de usuario por departamento.
 
 * Diseño (UI/UX): Prototipos y guías visuales.
 
