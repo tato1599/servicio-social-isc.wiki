@@ -8,7 +8,7 @@ Bienvenidos a la documentación técnica del proyecto. Este espacio centraliza t
 
 * Diseño (UI/UX): Prototipos y guías visuales.
 
-* Estándares de Desarrollo:
+Estándares de Desarrollo:
 
 * Guía de Commits: Convenciones para un historial de Git limpio.
 
