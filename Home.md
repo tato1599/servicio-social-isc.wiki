@@ -6,7 +6,7 @@ Bienvenidos a la documentación técnica del proyecto. Este espacio centraliza t
 
 * [Requerimientos](https://github.com/tato1599/servicio-social-isc/wiki/Requerimientos): Casos de uso y flujos de usuario por departamento.
 
-* Diseño (UI/UX): Prototipos y guías visuales.
+* [Diseño (UI/UX)](https://github.com/tato1599/servicio-social-isc/wiki/Dise%C3%B1o-UX-UI): Prototipos y guías visuales.
 
 Estándares de Desarrollo:
 
