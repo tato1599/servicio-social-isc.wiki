@@ -1,6 +1,6 @@
 # Estrategia de Diseño UX/UI - Sistema de Gestión de Horarios
 
-Este documento define las directrices de diseño para la interfaz de usuario, asegurando que la gestión de los datos definidos en el [Diccionario de Datos](./Diccionario-de-Datos) sea intuitiva, rápida y libre de errores humanos.
+Este documento define las directrices de diseño para la interfaz de usuario, asegurando que la gestión de los datos definidos en el [Diccionario de Datos](https://github.com/tato1599/servicio-social-isc/wiki/Arquitectura-de-Datos#diccionario-de-datos) sea intuitiva, rápida y libre de errores humanos.
 
 ---
 
