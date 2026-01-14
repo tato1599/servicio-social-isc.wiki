@@ -63,4 +63,9 @@ Para facilitar la lectura rápida de la programación académica:
 3.  **Perfil de Coordinador:** Basado en `users`, permite gestionar la `profile_photo_path` y ver estadísticas del departamento.
 
 ---
+
+## 6. Pantallas de diseño (Prototipo)
+
+![dashboard](https://github.com/tato1599/servicio-social-isc/blob/main/assets/dashboard.png)
+
 *Última actualización: Enero 2026*
