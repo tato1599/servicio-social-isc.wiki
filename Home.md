@@ -10,7 +10,7 @@ Bienvenidos a la documentación técnica del proyecto. Este espacio centraliza t
 
 Estándares de Desarrollo:
 
-* Guía de Commits: Convenciones para un historial de Git limpio.
+* [Guia de commits](https://github.com/tato1599/servicio-social-isc/wiki/Guia-de-commits): Convenciones para un historial de Git limpio.
 
 * Estilo de Programación: Reglas de código (PSR) para Laravel.
 
