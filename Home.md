@@ -12,7 +12,7 @@ Estándares de Desarrollo:
 
 * [Guia de commits](https://github.com/tato1599/servicio-social-isc/wiki/Guia-de-commits): Convenciones para un historial de Git limpio.
 
-* Estilo de Programación: Reglas de código (PSR) para Laravel.
+* [Estilo de Programación](https://github.com/tato1599/servicio-social-isc/wiki/Estilo-de-Programaci%C3%B3n): Reglas de código (PSR) para Laravel.
 
 * Documentación Administrativa: Archivos de origen (Excel) y peticiones de departamentos.
 
