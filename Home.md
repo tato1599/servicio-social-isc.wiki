@@ -14,6 +14,6 @@ Estándares de Desarrollo:
 
 * [Estilo de Programación](https://github.com/tato1599/servicio-social-isc/wiki/Estilo-de-Programaci%C3%B3n): Reglas de código (PSR) para Laravel.
 
-* Documentación Administrativa: Archivos de origen (Excel) y peticiones de departamentos.
+* [Documentación Administrativa](https://github.com/tato1599/servicio-social-isc/wiki/Documentaci%C3%B3n-Administrativa): Archivos de origen (Excel) y peticiones de departamentos.
 
 **Nota: Esta documentación se encuentra en fase provisional y puede estar sujeta a cambios conforme avance el ciclo de desarrollo.**
