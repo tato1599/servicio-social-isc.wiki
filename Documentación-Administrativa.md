@@ -1,0 +1,1 @@
+En la siguiente sección se encuentran los archivos necesarios que describen el funcionamiento administrativo 
