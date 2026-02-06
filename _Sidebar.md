@@ -9,7 +9,6 @@
 
 ### 🎨 Interfaz y UX
 * [[Diseño UX UI]]
-* [[Arquitectura del Sidebar]]
 
 ### 💻 Desarrollo
 * [[Guía de commits]]
