@@ -5,7 +5,6 @@
 ### 🏗️ Arquitectura Técnica
 * [[Arquitectura de Datos]]
 * [[Gestión de Módulos]]
-* [[Seguridad y Roles]]
 
 ### 🎨 Interfaz y UX
 * [[Diseño UX UI]]
